@@ -1,4 +1,4 @@
-public class HelloApp_uc4{
+public class uc4_helloapp{
     public static void main(String[] args) {
         // Check if any command-line arguments were provided
         if (args.length > 0) {

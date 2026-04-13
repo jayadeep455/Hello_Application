@@ -24,5 +24,4 @@ public class uc5_helloapp {
             // Step 4: Print the final dynamically built string
             System.out.println("Hello, " + namesBuilder.toString() + "!");
         }
-    }
 }
